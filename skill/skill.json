@@ -1,0 +1,29 @@
+{
+  "manifest": {
+    "manifestVersion": "1.0",
+    "publishingInformation": {
+      "locales": {
+        "de-DE": {
+          "name": "Claudia",
+          "summary": "Fragen an ein Sprachmodell",
+          "description": "Privater Skill: Fragen an ein Sprachmodell.",
+          "examplePhrases": [
+            "Alexa, frag Claudia, warum der Himmel blau ist"
+          ]
+        }
+      },
+      "isAvailableWorldwide": false,
+      "distributionCountries": [
+        "DE"
+      ],
+      "category": "KNOWLEDGE_AND_TRIVIA"
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "arn:aws:lambda:eu-west-1:<AWS-KONTO-ID>:function:claudia-alexa"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+build/
+lambda.zip
+__pycache__/
+.env
+.ask/
